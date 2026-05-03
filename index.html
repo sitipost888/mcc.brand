@@ -1,0 +1,1408 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МСС — Маркетинговые сайты со смыслом | Находим суть бизнеса и упаковываем в лендинг</title>
+    <meta name="description" content="Юлия, основатель МСС. Нахожу ДНК бизнеса, создаю манифест и ценности, упаковываю в продающий лендинг. Для стоматологий, клиник, отелей, производств. Два тарифа: 60 000 и 90 000 ₽. +7 923 570-33-35">
+    <meta name="keywords" content="маркетинговый сайт, сайт со смыслом, смыслы бренда, манифест бренда, ДНК бренда, продающий лендинг, студия смыслов, МСС, Юлия, сайт для бизнеса, упаковка смыслов">
+    <meta property="og:title" content="МСС — Маркетинговые сайты со смыслом">
+    <meta property="og:description" content="Находим суть бизнеса и упаковываем в лендинг. Два тарифа: от 60 000 до 90 000 ₽.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg: #0b0b0d;
+            --bg2: #111113;
+            --bg3: #151517;
+            --accent: #b3975c;
+            --accent-light: #c4a96e;
+            --accent-dim: rgba(179, 151, 92, 0.08);
+            --accent-border: rgba(179, 151, 92, 0.2);
+            --text: #e8e4dc;
+            --text-heading: #ffffff;
+            --muted: #8a8880;
+            --border: rgba(255, 255, 255, 0.06);
+            --card-bg: #151517;
+            --nav-bg: rgba(11, 11, 13, 0.92);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Golos Text', sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            background: var(--nav-bg);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--accent);
+            letter-spacing: 0.05em;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--text);
+        }
+
+        nav a.cta-nav {
+            background: var(--accent);
+            color: #0b0b0d;
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 0.5rem 1.2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: background 0.2s;
+            white-space: nowrap;
+        }
+
+        nav a.cta-nav:hover {
+            background: var(--accent-light);
+        }
+
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 8rem 2rem 5rem;
+            max-width: 1100px;
+            margin: 0 auto;
+            z-index: 1;
+        }
+
+        .hero-eyebrow {
+            font-family: 'Golos Text', sans-serif;
+            font-size: 0.72rem;
+            letter-spacing: 0.2em;
+            color: var(--accent);
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+        }
+
+        .hero-eyebrow::before {
+            content: '';
+            display: inline-block;
+            width: 2rem;
+            height: 1px;
+            background: var(--accent);
+        }
+
+        h1 {
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 600;
+            font-size: clamp(2.2rem, 5.5vw, 4.2rem);
+            line-height: 1.08;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.5rem;
+            color: var(--text-heading);
+        }
+
+        h1 em {
+            font-style: normal;
+            color: var(--accent);
+        }
+
+        .hero-sub {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            color: var(--muted);
+            max-width: 620px;
+            margin-bottom: 2.5rem;
+            line-height: 1.65;
+        }
+
+        .hero-cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--accent);
+            color: #0b0b0d;
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 0.9rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: background 0.2s, transform 0.15s;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-light);
+            transform: translateY(-1px);
+        }
+
+        .btn-ghost {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: transparent;
+            color: var(--text);
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 500;
+            font-size: 1rem;
+            padding: 0.9rem 1.5rem;
+            border-radius: 5px;
+            border: 1px solid var(--accent-border);
+            text-decoration: none;
+            transition: border-color 0.2s;
+        }
+
+        .btn-ghost:hover {
+            border-color: var(--accent);
+        }
+
+        .hero-proof {
+            margin-top: 3rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .proof-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .proof-num {
+            font-family: 'Golos Text', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--accent);
+            line-height: 1;
+        }
+
+        .proof-label {
+            font-size: 0.82rem;
+            color: var(--muted);
+            margin-top: 0.2rem;
+        }
+
+        section {
+            position: relative;
+            z-index: 1;
+            padding: 5rem 2rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-label {
+            font-family: 'Golos Text', sans-serif;
+            font-size: 0.68rem;
+            letter-spacing: 0.2em;
+            color: var(--accent);
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+        }
+
+        .section-label::before {
+            content: '';
+            display: inline-block;
+            width: 1.5rem;
+            height: 1px;
+            background: var(--accent);
+        }
+
+        h2 {
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 600;
+            font-size: clamp(1.7rem, 3.8vw, 2.8rem);
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            color: var(--text-heading);
+        }
+
+        h2 em {
+            font-style: normal;
+            color: var(--accent);
+        }
+
+        .section-desc {
+            color: var(--muted);
+            max-width: 600px;
+            margin-bottom: 3rem;
+            font-size: 1.05rem;
+        }
+
+        .top-quote-section {
+            background: var(--bg3);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .top-quote {
+            font-family: 'Golos Text', sans-serif;
+            font-size: clamp(1.2rem, 3vw, 2rem);
+            font-weight: 600;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.5;
+            color: var(--text-heading);
+        }
+
+        .top-quote em {
+            font-style: normal;
+            color: var(--accent);
+        }
+
+        .problem-section {
+            background: var(--bg2);
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .problem-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 1.8rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .problem-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: #c44d4d;
+            opacity: 0.4;
+        }
+
+        .problem-icon {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+        }
+
+        .problem-card h3 {
+            font-family: 'Golos Text', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 0.6rem;
+            color: var(--text-heading);
+        }
+
+        .problem-card p {
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        .meaning-section {
+            background: var(--bg);
+        }
+
+        .meaning-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .meaning-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 2.5rem 2rem;
+            position: relative;
+            overflow: hidden;
+            transition: border-color 0.25s, transform 0.2s;
+        }
+
+        .meaning-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .meaning-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--accent);
+        }
+
+        .meaning-icon {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            line-height: 1;
+        }
+
+        .meaning-card h3 {
+            font-family: 'Golos Text', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            letter-spacing: 0.02em;
+        }
+
+        .meaning-card p {
+            font-size: 0.92rem;
+            color: var(--muted);
+            line-height: 1.75;
+        }
+
+        .process-section {
+            background: var(--bg2);
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .process-step {
+            text-align: center;
+            padding: 2rem 1rem;
+            position: relative;
+        }
+
+        .step-num {
+            font-family: 'Golos Text', sans-serif;
+            font-size: 3rem;
+            font-weight: 600;
+            color: rgba(179, 151, 92, 0.1);
+            line-height: 1;
+            margin-bottom: 0.8rem;
+        }
+
+        .step-title {
+            font-family: 'Golos Text', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .step-desc {
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        .process-note {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .pricing-section {
+            background: var(--bg);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .pricing-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 2.5rem 2rem;
+            position: relative;
+            overflow: hidden;
+            transition: border-color 0.25s, transform 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pricing-card.featured {
+            border-color: var(--accent);
+            box-shadow: 0 4px 24px rgba(179, 151, 92, 0.08);
+        }
+
+        .pricing-card.featured::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--accent);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .pricing-name {
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--accent);
+            margin-bottom: 0.8rem;
+            letter-spacing: 0.04em;
+        }
+
+        .pricing-price {
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 600;
+            font-size: 2.8rem;
+            color: var(--text-heading);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .pricing-sub {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 2rem;
+        }
+
+        .pricing-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+            margin-bottom: 2rem;
+            flex: 1;
+        }
+
+        .pricing-list li {
+            font-size: 0.88rem;
+            color: var(--muted);
+            display: flex;
+            align-items: flex-start;
+            gap: 0.65rem;
+        }
+
+        .pricing-list li::before {
+            content: '✦';
+            color: var(--accent);
+            font-size: 0.7rem;
+            flex-shrink: 0;
+            margin-top: 0.3rem;
+        }
+
+        .pricing-cta {
+            display: block;
+            text-align: center;
+            background: transparent;
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            padding: 0.8rem;
+            border-radius: 4px;
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .pricing-cta:hover {
+            background: var(--accent);
+            color: #0b0b0d;
+        }
+
+        .pricing-card.featured .pricing-cta {
+            background: var(--accent);
+            color: #0b0b0d;
+        }
+
+        .pricing-card.featured .pricing-cta:hover {
+            background: var(--accent-light);
+        }
+
+        .pricing-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--accent);
+            color: #0b0b0d;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.25rem 0.7rem;
+            border-radius: 3px;
+            letter-spacing: 0.05em;
+        }
+
+        .manifest-section {
+            background: var(--bg2);
+        }
+
+        .manifest-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .manifest-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 2.2rem 2rem;
+            position: relative;
+            overflow: hidden;
+            transition: border-color 0.25s, transform 0.2s;
+        }
+
+        .manifest-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .manifest-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--accent);
+            opacity: 0.5;
+        }
+
+        .manifest-icon {
+            font-size: 2rem;
+            margin-bottom: 1.2rem;
+            line-height: 1;
+        }
+
+        .manifest-card h3 {
+            font-family: 'Golos Text', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 0.8rem;
+            letter-spacing: 0.02em;
+        }
+
+        .manifest-card p {
+            font-size: 0.9rem;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .founder-section {
+            background: var(--bg);
+        }
+
+        .founder-layout {
+            display: flex;
+            align-items: flex-start;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .founder-photo {
+            width: 180px;
+            height: 220px;
+            flex-shrink: 0;
+            border-radius: 8px;
+            border: 1px solid var(--accent-border);
+            overflow: hidden;
+            background: var(--bg3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .founder-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .founder-text h3 {
+            font-family: 'Golos Text', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--text-heading);
+            margin-bottom: 0.3rem;
+        }
+
+        .founder-text .founder-role {
+            font-size: 0.85rem;
+            color: var(--accent);
+            letter-spacing: 0.04em;
+            margin-bottom: 1.5rem;
+        }
+
+        .founder-text p {
+            font-size: 0.95rem;
+            color: var(--muted);
+            line-height: 1.75;
+            margin-bottom: 1rem;
+        }
+
+        .faq-section {
+            background: var(--bg2);
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            margin-top: 2.5rem;
+            max-width: 800px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-q {
+            width: 100%;
+            background: var(--card-bg);
+            border: none;
+            padding: 1.4rem 1.8rem;
+            text-align: left;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--text-heading);
+            transition: background 0.2s;
+        }
+
+        .faq-q:hover {
+            background: var(--bg2);
+        }
+
+        .faq-q.open {
+            color: var(--accent);
+        }
+
+        .faq-arrow {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            border: 1.5px solid var(--muted);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.25s, border-color 0.2s;
+            font-size: 0.7rem;
+            color: var(--muted);
+        }
+
+        .faq-q.open .faq-arrow {
+            transform: rotate(45deg);
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .faq-a {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease, padding 0.25s;
+            background: var(--card-bg);
+        }
+
+        .faq-a.open {
+            max-height: 500px;
+        }
+
+        .faq-a-inner {
+            padding: 1.2rem 1.8rem 1.6rem;
+            font-size: 0.9rem;
+            color: var(--muted);
+            line-height: 1.75;
+        }
+
+        .form-section {
+            background: var(--bg);
+        }
+
+        .form-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+            margin-top: 2rem;
+        }
+
+        .form-left h2 {
+            margin-bottom: 1rem;
+        }
+
+        .form-left p {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-lines {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .contact-line {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        .contact-line strong {
+            color: var(--text-heading);
+        }
+
+        .contact-line a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .btn-tg {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--accent);
+            color: #0b0b0d;
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: background 0.2s;
+            margin-top: 1rem;
+        }
+
+        .btn-tg:hover {
+            background: var(--accent-light);
+        }
+
+        .contact-note-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 2rem;
+            color: var(--muted);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+
+        .contact-note-box strong {
+            color: var(--text-heading);
+        }
+
+        footer {
+            background: var(--bg);
+            border-top: 1px solid var(--border);
+            padding: 2rem;
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--muted);
+            position: relative;
+            z-index: 1;
+        }
+
+        footer .footer-brand {
+            font-family: 'Golos Text', sans-serif;
+            font-size: 1rem;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .sticky-cta {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 200;
+            padding: 1rem;
+            background: rgba(11, 11, 13, 0.95);
+            border-top: 1px solid var(--border);
+            backdrop-filter: blur(12px);
+        }
+
+        .sticky-cta a {
+            display: block;
+            text-align: center;
+            background: var(--accent);
+            color: #0b0b0d;
+            font-family: 'Golos Text', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 1rem;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .inline-cta {
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 860px) {
+            nav {
+                padding: 1rem;
+            }
+
+            section {
+                padding: 4rem 1.2rem;
+            }
+
+            .hero {
+                padding: 6rem 1.2rem 3rem;
+            }
+
+            .form-layout,
+            .founder-layout {
+                grid-template-columns: 1fr;
+                flex-direction: column;
+                gap: 2rem;
+            }
+
+            .founder-photo {
+                width: 140px;
+                height: 170px;
+            }
+
+            .pricing-grid {
+                grid-template-columns: 1fr;
+                max-width: 100%;
+            }
+
+            .meaning-grid,
+            .manifest-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .problem-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .process-steps {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.6rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .sticky-cta {
+                display: block;
+            }
+
+            nav a.cta-nav {
+                display: none;
+            }
+
+            .hero {
+                padding-top: 5rem;
+            }
+
+            .process-steps {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-proof {
+                gap: 1.5rem;
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero>* {
+            animation: fadeUp 0.6s ease both;
+        }
+
+        .hero>*:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .hero>*:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .hero>*:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .hero>*:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+
+        .hero>*:nth-child(5) {
+            animation-delay: 0.5s;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">МСС<span>·студия</span></a>
+        <a href="#contact" class="cta-nav">Обсудить проект →</a>
+    </nav>
+
+    <!-- БЛОК 1. ПЕРВЫЙ ЭКРАН -->
+    <section style="padding:0; position:relative; overflow:hidden;">
+        <div class="hero">
+            <div class="hero-eyebrow">Маркетинговые сайты со смыслом</div>
+            <h1>Ваш бизнес стоит дороже,<br>чем о нём говорит <em>сайт</em></h1>
+            <p class="hero-sub">Клиент не видит разницы между вами и конкурентами — и сравнивает цены. Вы теряете деньги не потому, что продукт плохой. А потому, что ваша настоящая ценность не сформулирована. Я нахожу эту ценность — вашу суть — и делаю её главным аргументом. Без скидок.</p>
+            <div class="hero-cta-row">
+                <a href="#contact" class="btn-primary">Найти суть моего бизнеса →</a>
+                <a href="#problem" class="btn-ghost">Почему «просто сайт» не работает</a>
+            </div>
+            <div class="hero-proof">
+                <div class="proof-item">
+                    <span class="proof-num">Суть</span>
+                    <span class="proof-label">вместо штампов</span>
+                </div>
+                <div class="proof-item">
+                    <span class="proof-num">Манифест</span>
+                    <span class="proof-label">как аргумент</span>
+                </div>
+                <div class="proof-item">
+                    <span class="proof-num">Сайт</span>
+                    <span class="proof-label">который продаёт</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЦИТАТА-МОСТИК -->
+    <div class="top-quote-section">
+        <p class="top-quote">
+            Пока клиент не видит разницы — он сравнивает цены.<br><em>Суть убирает сравнение.</em> Суть продаёт без скидок.
+        </p>
+    </div>
+
+    <!-- БЛОК 2. ПОЧЕМУ «ПРОСТО САЙТ» НЕ РАБОТАЕТ -->
+    <section class="problem-section" id="problem">
+        <div class="container">
+            <div class="section-label">Проблема</div>
+            <h2>Почему «просто сайт»<br><em>не приносит денег</em></h2>
+            <p class="section-desc">Большинство сайтов не решают задачу бизнеса. Они просто существуют. А вы теряете клиентов — каждый день.</p>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">👁️</div>
+                    <h3>Без сути вы невидимы</h3>
+                    <p>Когда сайт говорит штампами — «надёжность», «качество», «индивидуальный подход» — клиент не отличает вас от соседа. Выбор сводится к цене. Вы демпингуете там, где могли бы диктовать условия.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">🎨</div>
+                    <h3>Дорогой дизайн не заменяет аргумент</h3>
+                    <p>Можно нарисовать сайт за 300 тысяч. Но если клиент за 3 секунды не получил ответ на вопрос «почему вы?», он уходит. Дизайн удерживает внимание. Смысл удерживает клиента.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">📄</div>
+                    <h3>Штампы убивают доверие</h3>
+                    <p>«Мы — лидеры рынка» не работает. Работает живая суть: «Шеф лично пробует каждое блюдо перед подачей». Это не текст. Это аргумент. Который продаёт.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 3. СМЫСЛЫ И МАНИФЕСТ -->
+    <section class="meaning-section" id="meaning">
+        <div class="container">
+            <div class="section-label">Продукт</div>
+            <h2>Смыслы — это не философия.<br>Это <em>механизм продаж</em></h2>
+            <p class="section-desc">Три документа, которые превращают сайт из витрины в аргумент. Который продаёт без скидок.</p>
+            <div class="meaning-grid">
+                <div class="meaning-card">
+                    <div class="meaning-icon">🧬</div>
+                    <h3>Смыслы = ДНК бренда</h3>
+                    <p>Не «что вы делаете», а «зачем». Не «печём хлеб», а «каждое утро дарим городу запах свежей выпечки». Это основание, из которого растёт всё: тексты, дизайн, общение с клиентами.</p>
+                </div>
+                <div class="meaning-card">
+                    <div class="meaning-icon">📜</div>
+                    <h3>Манифест = ваш главный аргумент</h3>
+                    <p>Документ, который отвечает на вопрос: «Почему вы?» Без него каждый текст живёт своей жизнью. С ним — сайт, соцсети, скрипты менеджеров говорят одним голосом. Клиент слышит цельный бренд. Доверие растёт.</p>
+                </div>
+                <div class="meaning-card">
+                    <div class="meaning-icon">🤝</div>
+                    <h3>Ценности = обещание клиенту</h3>
+                    <p>Не абстрактное «качество и сервис». А конкретное, проверяемое: «Шеф лично пробует каждое блюдо перед подачей». Это даёт клиенту уверенность в выборе.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 4. КАК РАБОТАЕМ -->
+    <section class="process-section" id="process">
+        <div class="container">
+            <div class="section-label">Процесс</div>
+            <h2>4 этапа <em>от сути к сайту</em></h2>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-num">1</div>
+                    <div class="step-title">Погружение</div>
+                    <p class="step-desc">Созвон или интервью. Я задаю вопросы, на которые вы, возможно, не отвечали себе раньше. Ищем суть. (1–2 дня)</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-num">2</div>
+                    <div class="step-title">Смыслы и манифест</div>
+                    <p class="step-desc">Формулирую ДНК, манифест, ценности. Согласовываем. Это главный этап. (3–5 дней)</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-num">3</div>
+                    <div class="step-title">Тексты и дизайн</div>
+                    <p class="step-desc">На основе манифеста пишу каждый блок. Дизайн в атмосфере бренда. Визуал усиливает суть. (5–7 дней)</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-num">4</div>
+                    <div class="step-title">Сайт</div>
+                    <p class="step-desc">Верстаю, адаптирую, запускаю. Вы получаете цифровой актив, который продаёт 24/7. (1–2 дня)</p>
+                </div>
+            </div>
+            <p class="process-note">Полный цикл: 10–14 рабочих дней</p>
+        </div>
+    </section>
+
+    <!-- БЛОК 5. ТАРИФЫ -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-label">Тарифы</div>
+            <h2>Два продукта.<br><em>Одна суть</em></h2>
+            <div class="pricing-grid">
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Основной</div>
+                    <div class="pricing-name">Смыслы + Сайт</div>
+                    <div class="pricing-price">60 000 ₽</div>
+                    <p class="pricing-sub">Для большинства твёрдых бизнесов</p>
+                    <ul class="pricing-list">
+                        <li>Глубинный поиск ДНК бренда</li>
+                        <li>Манифест бренда (документ)</li>
+                        <li>Ценности (3–5 живых принципов)</li>
+                        <li>Продающий лендинг на основе найденных смыслов</li>
+                        <li>Тексты, написанные от манифеста</li>
+                        <li>Дизайн в атмосфере бренда</li>
+                        <li>Адаптация под все устройства</li>
+                        <li>Базовая SEO-оптимизация</li>
+                        <li>Правки до утверждения</li>
+                        <li>Старт: 50% предоплата, 50% после сдачи</li>
+                    </ul>
+                    <a href="#contact" class="pricing-cta">Обсудить →</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-badge">Полный</div>
+                    <div class="pricing-name">ДНК под ключ</div>
+                    <div class="pricing-price">90 000 ₽</div>
+                    <p class="pricing-sub">Для амбициозных проектов</p>
+                    <ul class="pricing-list">
+                        <li>Всё из тарифа «Смыслы + Сайт»</li>
+                        <li>Визуальный код бренда</li>
+                        <li>Генерация имиджевых изображений</li>
+                        <li>Смысловые тексты для соцсетей (5 шт.)</li>
+                        <li>Стратегия контента на 1 месяц</li>
+                        <li>30 дней поддержки после сдачи</li>
+                    </ul>
+                    <a href="#contact" class="pricing-cta">Обсудить →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 6. МАНИФЕСТ МСС -->
+    <section class="manifest-section" id="manifest">
+        <div class="container">
+            <div class="section-label">Манифест МСС</div>
+            <h2>Принципы,<br><em>в которые я верю</em></h2>
+            <p class="section-desc">Это не просто слова. Это то, как я работаю с каждым проектом.</p>
+            <div class="manifest-grid">
+                <div class="manifest-card">
+                    <div class="manifest-icon">🎯</div>
+                    <h3>Сначала суть — потом форма</h3>
+                    <p>Я не начинаю с дизайна. Я начинаю с вопроса «зачем». Сайт — это носитель смыслов, а не наоборот.</p>
+                </div>
+                <div class="manifest-card">
+                    <div class="manifest-icon">🤖</div>
+                    <h3>Нейросети как команда</h3>
+                    <p>Под моим управлением работают ИИ-инструменты: копирайтер, аналитик, SEO-специалист. Скорость агентства — ответственность одного человека.</p>
+                </div>
+                <div class="manifest-card">
+                    <div class="manifest-icon">💎</div>
+                    <h3>Спокойная уверенность</h3>
+                    <p>Я перевожу ваш профессионализм на язык, понятный клиенту. Без крикливых обещаний. Ясность, которая ведёт к действию.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 7. О СЕБЕ -->
+    <section class="founder-section" id="founder">
+        <div class="container">
+            <div class="section-label">Основатель</div>
+            <div class="founder-layout">
+                <div class="founder-photo">
+                    <img src="https://i.ibb.co/Fbh3Dcb8/IMG-0698.jpg" alt="Юлия, основатель МСС">
+                </div>
+                <div class="founder-text">
+                    <h3>Юлия</h3>
+                    <p class="founder-role">Основатель МСС</p>
+                    <p>Я не веб-дизайнер. Я не копирайтер. Я нахожу суть бизнеса и упаковываю её в сайт.</p>
+                    <p>5 лет в рекламе. Я знаю, почему клиенты уходят, а заявки не приходят. Причина почти никогда не в дизайне. Причина — в отсутствии сути. Когда бизнес не может объяснить, почему он, — клиент выбирает по цене.</p>
+                    <p>Под моим управлением — команда нейросетей. Это даёт скорость агентства при личной ответственности за каждый проект. Я веду ваш проект от первого созвона до сдачи. Я лично отвечаю за результат.</p>
+                    <p>Моя специализация — твёрдый бизнес. Стоматологии, клиники, рестораны, отели, производства, юристы. Те, кто делает реальное дело, но пока не умеет объяснять это так, чтобы клиент чувствовал и выбирал.</p>
+                </div>
+            </div>
+            <div class="inline-cta">
+                <a href="#contact" class="btn-primary">Обсудить мой проект →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 8. FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-label">Вопросы и ответы</div>
+            <h2>Часто задаваемые <em>вопросы</em></h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        Сколько времени занимает работа?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">Поиск смыслов и манифест — 3–5 дней. Сайт — 7–10 дней. Общий срок — 2–3 недели. Срочные проекты обсуждаем индивидуально.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        Что нужно от меня?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">Логотип (если есть), фотографии и 30–40 минут на интервью. Я задаю вопросы, на которые вы, возможно, не отвечали себе раньше. Без громоздких брифов.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        Я получу не шаблонный сайт?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">Да. Каждый сайт строится из найденной сути конкретного бизнеса. Это не шаблон. Это ваш характер, упакованный в цифровой актив.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        Что если мне не понравится манифест?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">Манифест — результат совместной работы. Я не придумываю его в одиночку, а нахожу вместе с вами. Если что-то не откликается — дорабатываю. Финальный платёж только после вашего «принято».</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        Как происходит оплата?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">50% перед стартом, 50% после сдачи готового сайта. По договору или счёту. Работаем официально.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        Вы делаете только лендинги?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">Моя специализация — маркетинговые сайты со смыслом. Мощный лендинг с продающими блоками. Для большинства твёрдых бизнесов это оптимальное решение. Многостраничники обсуждаем индивидуально.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        Что с доменом и хостингом?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">Помогаю выбрать и настроить. Домен — около 200 ₽/год. Хостинг — от 300 ₽/мес. Эти расходы не входят в стоимость сайта, но я беру настройку на себя.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        Почему 60 000, а не 150 000 как в агентстве?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">Я — соло-эксперт с командой нейросетей. У меня нет офиса, менеджеров, продажников. Вы платите за смыслы и результат, а не за аренду переговорной. Плюс — вы работаете напрямую с основателем. Без посредников.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" onclick="toggleFaq(this)">
+                        Я не знаю, есть ли у моего бизнеса «суть». Это не помешает?
+                        <span class="faq-arrow">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">Суть есть у каждого бизнеса. Я её нахожу, а не придумываю. Вы просто рассказываете о своём деле — я задаю вопросы. Ответы становятся манифестом. Вам не нужно быть «философом бренда».</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 9. КОНТАКТЫ -->
+    <section class="form-section" id="contact">
+        <div class="container">
+            <div class="section-label">Контакты</div>
+            <div class="form-layout">
+                <div class="form-left">
+                    <h2>Найдём смыслы<br><em>вашего бизнеса</em></h2>
+                    <p>Напишите мне в TenChat или Telegram. Я задам 3 вопроса, которые помогут понять, есть ли у вашего бизнеса характер. Это не бриф. Это начало поиска ДНК. Отвечаю лично.</p>
+                    <div class="contact-lines">
+                        <div class="contact-line">
+                            <span>💬 Telegram:</span>
+                            <strong><a href="https://t.me/+79235703335">+7 923 570-33-35</a></strong>
+                        </div>
+                        <div class="contact-line">
+                            <span>📱 TenChat:</span>
+                            <strong><a href="#" onclick="return false;" style="cursor:default;opacity:0.5;">ссылка скоро появится</a></strong>
+                        </div>
+                        <div class="contact-line">
+                            <span>📞 Телефон:</span>
+                            <strong><a href="tel:+79235703335">+7 923 570-33-35</a></strong>
+                        </div>
+                    </div>
+                    <a href="https://t.me/+79235703335" class="btn-tg" target="_blank">✈ Написать в Telegram</a>
+                </div>
+                <div class="contact-note-box">
+                    <strong>Не любите формы?</strong><br><br>
+                    Просто напишите мне в Telegram. Без брифа. Без обязательств. Три вопроса — и вы поймёте, есть ли у вашего бизнеса характер. Отвечаю лично. Обычно — в течение нескольких часов.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-brand">МСС — Маркетинговые Сайты со Смыслом</div>
+        <p>Юлия, основатель | <a href="https://t.me/+79235703335">Telegram</a> | <a href="tel:+79235703335">+7 923 570-33-35</a></p>
+        <p style="margin-top:0.5rem;">© 2026 МСС. Все права защищены.</p>
+    </footer>
+
+    <div class="sticky-cta">
+        <a href="#contact">Найти суть моего бизнеса →</a>
+    </div>
+
+    <script>
+        function toggleFaq(btn) {
+            const item = btn.parentElement;
+            const answer = item.querySelector('.faq-a');
+            const isOpen = answer.classList.contains('open');
+            document.querySelectorAll('.faq-a.open').forEach(a => a.classList.remove('open'));
+            document.querySelectorAll('.faq-q.open').forEach(b => b.classList.remove('open'));
+            if (!isOpen) {
+                answer.classList.add('open');
+                btn.classList.add('open');
+            }
+        }
+    </script>
+</body>
+</html>
